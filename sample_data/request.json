@@ -1,0 +1,13 @@
+{
+  "id": "opening-request",
+  "text": "过江搭船",
+  "at": 1790003900,
+  "start": 1790004400,
+  "stop": 1790008100,
+  "filters": {
+    "bike_type": "folding",
+    "to_pier": "sand",
+    "bicycle_count": 2
+  },
+  "limit": 4
+}

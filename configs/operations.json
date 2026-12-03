@@ -1,0 +1,100 @@
+{
+  "intent": "find-sailing",
+  "attributes": {
+    "line": {
+      "type": "text"
+    },
+    "vessel": {
+      "type": "text"
+    },
+    "depart": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "cutoff": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "dock": {
+      "type": "text"
+    },
+    "landing": {
+      "type": "text"
+    },
+    "bikes": {
+      "type": "set"
+    },
+    "capacity": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "standing": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "ramp_metres": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "ramp_mm": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    }
+  },
+  "filters": {
+    "bike_type": {
+      "type": "text"
+    },
+    "to_pier": {
+      "type": "text"
+    },
+    "bicycle_count": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "from_dock": {
+      "type": "text"
+    },
+    "max_walk": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    },
+    "wide_bike": {
+      "type": "number",
+      "min": 0,
+      "max": 1000000000000
+    }
+  },
+  "schemas": {
+    "deck.v1": {
+      "deck": [
+        0,
+        80
+      ],
+      "held": [
+        0,
+        80
+      ],
+      "boarded": [
+        0,
+        80
+      ]
+    }
+  },
+  "channels": {
+    "departure": 0.8,
+    "landing-pier": 0.75
+  },
+  "result": "boardings",
+  "signal_ttl": 2400,
+  "confidential": false,
+  "boarding_signal_window": 3000
+}

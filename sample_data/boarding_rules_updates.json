@@ -1,0 +1,285 @@
+{
+  "clock": 1790016000,
+  "steps": [
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "pending-correction",
+        "channel": "catalog",
+        "base": 1,
+        "operations": [
+          {
+            "key": "SAIL-312",
+            "title": "中埠 自行车 渡船",
+            "content": "中埠优先留有折叠车位。\n本条目由值班人员复核。",
+            "aliases": [
+              "渡船"
+            ],
+            "region": "east",
+            "family": "find-sailing",
+            "source": "municipal",
+            "starts": 1790000000,
+            "ends": 4000000000,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "line": "river-loop",
+              "vessel": "beiyu",
+              "depart": 1790006200,
+              "cutoff": 1790005960,
+              "dock": "central",
+              "landing": "sand",
+              "bikes": [
+                "folding",
+                "city"
+              ],
+              "capacity": 12,
+              "standing": 7,
+              "ramp_metres": 72,
+              "ramp_mm": 1150
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "cancel",
+      "payload": {
+        "ticket": "pending-correction"
+      }
+    },
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "counter-revision",
+        "channel": "catalog",
+        "base": 1,
+        "operations": [
+          {
+            "key": "SAIL-311",
+            "op": "retire"
+          },
+          {
+            "key": "SAIL-312",
+            "title": "中埠 自行车 渡船",
+            "content": "中埠优先留有折叠车位。\n本条目由值班人员复核。",
+            "aliases": [
+              "渡船"
+            ],
+            "region": "east",
+            "family": "find-sailing",
+            "source": "municipal",
+            "starts": 1790000000,
+            "ends": 4000000000,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "line": "river-loop",
+              "vessel": "beiyu",
+              "depart": 1790006200,
+              "cutoff": 1790005960,
+              "dock": "central",
+              "landing": "sand",
+              "bikes": [
+                "folding",
+                "city"
+              ],
+              "capacity": 12,
+              "standing": 7,
+              "ramp_metres": 72,
+              "ramp_mm": 1150
+            }
+          },
+          {
+            "key": "unclear-entry",
+            "title": "中埠 自行车 渡船",
+            "content": "中埠优先留有折叠车位。\n本条目由值班人员复核。",
+            "aliases": [
+              "渡船"
+            ],
+            "region": "east",
+            "family": "find-sailing",
+            "source": "municipal",
+            "starts": 1790000000,
+            "ends": 4000000000,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "line": "river-loop",
+              "vessel": "beiyu",
+              "depart": 1790006200,
+              "cutoff": 1790005960,
+              "dock": "central",
+              "landing": "sand",
+              "bikes": [
+                "folding",
+                "city"
+              ],
+              "capacity": 12,
+              "standing": 7,
+              "unexpected": "??",
+              "ramp_metres": 72,
+              "ramp_mm": 1150
+            }
+          },
+          {
+            "key": "SAIL-312",
+            "title": "中埠 自行车 渡船",
+            "content": "中埠优先留有折叠车位。\n本条目由值班人员复核。",
+            "aliases": [
+              "渡船"
+            ],
+            "region": "east",
+            "family": "find-sailing",
+            "source": "municipal",
+            "starts": 1790000000,
+            "ends": 4000000000,
+            "roles": [
+              "public"
+            ],
+            "attrs": {
+              "line": "river-loop",
+              "vessel": "beiyu",
+              "depart": 1790006200,
+              "cutoff": 1790005960,
+              "dock": "central",
+              "landing": "sand",
+              "bikes": [
+                "folding",
+                "city"
+              ],
+              "capacity": 12,
+              "standing": 7,
+              "ramp_metres": 72,
+              "ramp_mm": 1150
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "counter-revision",
+        "effective": 1790004810
+      }
+    },
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "restriction-notice",
+        "channel": "policy",
+        "base": 1,
+        "operations": [
+          {
+            "key": "upstream-hold",
+            "action": "block",
+            "axis": "key",
+            "target": "SAIL-311",
+            "reason": "DOCK_RESTRICTION",
+            "subject": "*",
+            "starts": 1790000000,
+            "ends": 4000000000
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "restriction-notice",
+        "effective": 1790004960
+      }
+    },
+    {
+      "action": "rollback",
+      "payload": {
+        "ticket": "restore-register",
+        "base": 2,
+        "target": 1,
+        "effective": 1790005020
+      }
+    },
+    {
+      "action": "stage",
+      "payload": {
+        "ticket": "counter-arrivals",
+        "channel": "signals",
+        "base": 1,
+        "operations": [
+          {
+            "key": "unsupported",
+            "subject": "SAIL-313",
+            "schema": "unknown-v9",
+            "sampled": 1790005100,
+            "arrived": 1790005110,
+            "values": {
+              "deck": 11,
+              "held": 0,
+              "boarded": 3
+            }
+          },
+          {
+            "key": "wrong-clock-order",
+            "subject": "SAIL-313",
+            "schema": "deck.v1",
+            "sampled": 1790005100,
+            "arrived": 1790005000,
+            "values": {
+              "deck": 11,
+              "held": 0,
+              "boarded": 3
+            }
+          },
+          {
+            "key": "fresh-counter",
+            "subject": "SAIL-313",
+            "schema": "deck.v1",
+            "sampled": 1790005220,
+            "arrived": 1790005230,
+            "values": {
+              "deck": 11,
+              "held": 0,
+              "boarded": 3
+            }
+          },
+          {
+            "key": "arrives-after-cutoff",
+            "subject": "SAIL-313",
+            "schema": "deck.v1",
+            "sampled": 1790005400,
+            "arrived": 1790006000,
+            "values": {
+              "deck": 11,
+              "held": 0,
+              "boarded": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "ticket": "counter-arrivals",
+        "effective": 1790005080
+      }
+    }
+  ],
+  "query": {
+    "id": "revision-request",
+    "text": "过江搭船",
+    "at": 1790005800,
+    "start": 1790004400,
+    "stop": 1790008100,
+    "filters": {
+      "bike_type": "folding",
+      "to_pier": "sand",
+      "bicycle_count": 2
+    },
+    "limit": 4
+  }
+}

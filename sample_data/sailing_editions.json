@@ -1,0 +1,271 @@
+{
+  "effective": 1790000000,
+  "reader": {
+    "name": "service-desk",
+    "roles": [
+      "public"
+    ]
+  },
+  "catalog": [
+    {
+      "key": "SAIL-311",
+      "title": "东滩 早班 渡船",
+      "content": "过江 渡船 自行车 东滩上船。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "xuefeng",
+        "depart": 1790005100,
+        "cutoff": 1790004850,
+        "dock": "east-quai",
+        "landing": "sand",
+        "bikes": [
+          "folding",
+          "city"
+        ],
+        "capacity": 12,
+        "standing": 7,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    },
+    {
+      "key": "SAIL-312",
+      "title": "中埠 自行车 渡船",
+      "content": "中埠优先留有折叠车位。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "beiyu",
+        "depart": 1790006200,
+        "cutoff": 1790005960,
+        "dock": "central",
+        "landing": "sand",
+        "bikes": [
+          "folding",
+          "city"
+        ],
+        "capacity": 12,
+        "standing": 7,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    },
+    {
+      "key": "SAIL-313",
+      "title": "南埠 渡船 行李班",
+      "content": "南埠 自行车 载物货架另行检查。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "sishui",
+        "depart": 1790006700,
+        "cutoff": 1790006420,
+        "dock": "south",
+        "landing": "sand",
+        "bikes": [
+          "cargo",
+          "folding"
+        ],
+        "capacity": 12,
+        "standing": 7,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    },
+    {
+      "key": "SAIL-314",
+      "title": "北堤 往田里 渡船",
+      "content": "客船只到北坡浅码头。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "shayan",
+        "depart": 1790007900,
+        "cutoff": 1790007700,
+        "dock": "east-quai",
+        "landing": "hill",
+        "bikes": [
+          "folding",
+          "city"
+        ],
+        "capacity": 12,
+        "standing": 7,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    },
+    {
+      "key": "SAIL-315",
+      "title": "亭东 渡船 观光",
+      "content": "亭东折叠车辆，定额二车。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "lake",
+        "depart": 1790007800,
+        "cutoff": 1790007480,
+        "dock": "pavilion",
+        "landing": "sand",
+        "bikes": [
+          "folding",
+          "city"
+        ],
+        "capacity": 12,
+        "standing": 1,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    },
+    {
+      "key": "SAIL-316",
+      "title": "码头晚班 渡船",
+      "content": "过江 晚班，按停靠说明查验。",
+      "aliases": [
+        "渡船"
+      ],
+      "region": "east",
+      "family": "find-sailing",
+      "source": "municipal",
+      "starts": 1790000000,
+      "ends": 4000000000,
+      "roles": [
+        "public"
+      ],
+      "attrs": {
+        "line": "river-loop",
+        "vessel": "sun",
+        "depart": 1790008800,
+        "cutoff": 1790008250,
+        "dock": "late",
+        "landing": "sand",
+        "bikes": [
+          "folding",
+          "city"
+        ],
+        "capacity": 12,
+        "standing": 7,
+        "ramp_metres": 72,
+        "ramp_mm": 1150
+      }
+    }
+  ],
+  "dictionary": [
+    {
+      "key": "desk-words",
+      "from": "过江搭船",
+      "to": "渡船",
+      "mode": "replace",
+      "priority": 5
+    },
+    {
+      "key": "general-note",
+      "from": "查一查",
+      "to": "渡船",
+      "mode": "expand",
+      "priority": 1
+    }
+  ],
+  "policy": [],
+  "signals": [
+    {
+      "key": "0-original",
+      "subject": "SAIL-311",
+      "schema": "deck.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "deck": 12,
+        "held": 2,
+        "boarded": 0
+      }
+    },
+    {
+      "key": "1-original",
+      "subject": "SAIL-312",
+      "schema": "deck.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "deck": 12,
+        "held": 1,
+        "boarded": 4
+      }
+    },
+    {
+      "key": "2-original",
+      "subject": "SAIL-313",
+      "schema": "deck.v1",
+      "sampled": 1790003500,
+      "arrived": 1790003510,
+      "values": {
+        "deck": 11,
+        "held": 0,
+        "boarded": 3
+      }
+    }
+  ],
+  "query": {
+    "id": "opening-request",
+    "text": "过江搭船",
+    "at": 1790003900,
+    "start": 1790004400,
+    "stop": 1790008100,
+    "filters": {
+      "bike_type": "folding",
+      "to_pier": "sand",
+      "bicycle_count": 2
+    },
+    "limit": 4
+  }
+}
